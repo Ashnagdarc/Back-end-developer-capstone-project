@@ -1,1 +1,2 @@
-# Back-end-developer-capstone-project
+# Back-end-developer-capstone-project/api/bookings/
+/api/registration/
